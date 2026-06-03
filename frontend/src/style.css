@@ -1,0 +1,10 @@
+/**
+ * Tailwind CSS Import
+ * -------------------
+ * Imports the Tailwind CSS framework and makes all
+ * utility classes available throughout the application.
+ *
+ * This import should be placed at the top of the main
+ * stylesheet so Tailwind styles are processed correctly.
+ */
+ @import "tailwindcss";
